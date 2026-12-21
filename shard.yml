@@ -1,0 +1,10 @@
+name: ara3297
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Mosaic Stock Keeper — tracks glass tesserae stock cover, reorder point and order size for a mosaic workshop (ARA 3297, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3297:
+    main: src/main.cr
